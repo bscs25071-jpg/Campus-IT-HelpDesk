@@ -1,0 +1,17 @@
+{
+  "name": "campus-helpdesk-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "setup": "node --env-file=.env setup.js",
+    "admin": "node --env-file=.env setup.js admin"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.0"
+  }
+}
