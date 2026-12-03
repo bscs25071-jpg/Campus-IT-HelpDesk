@@ -1,5 +1,7 @@
 # Campus IT Helpdesk
 
+For the three-container deployment on your third Ubuntu VM, follow the [VM3 Docker guide](docs/VM3-Docker.md).
+
 Students report IT problems and follow their tickets. An administrator reviews the campus queue and changes each ticket’s status.
 
 ## Run on your laptop
